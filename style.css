@@ -1,0 +1,213 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+}
+.navbar{
+    width: 100vw;
+    height: max-content;
+    background-color: gray;
+    border: 1px solid black;
+
+}
+.logo{
+    font-size: 60px;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+    font-size:30px ;
+}
+.btn{
+    width: 250px;
+    padding: 20px;
+    font-size: 30px;
+}
+.second{
+    background-color: gray;
+    padding: 50px;
+}
+.second h1{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 60px;
+}
+.second p{
+    align-items: center;
+    font-size: 30px;
+} */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  color:#222;
+}
+
+.logo{
+  font-size:32px;
+  letter-spacing:2px;
+}
+
+.navbar .nav-link{
+  margin:0 12px;
+  font-weight:500;
+}
+
+.hero-section{
+  padding:100px 0;
+}
+
+.hero-text{
+  max-width:600px;
+  margin:auto;
+  color:gray;
+}
+
+.hero-img{
+  height:400px;
+  width:100%;
+  object-fit:cover;
+}
+
+.category-section{
+  padding:80px 0;
+  background:#f8f8f8;
+}
+
+.category-box{
+  background:white;
+  padding:40px;
+  transition:0.3s;
+}
+
+.category-box:hover{
+  transform:translateY(-5px);
+}
+
+.category-box h3{
+  font-size:24px;
+  margin-bottom:15px;
+}
+
+.category-box p{
+  color:gray;
+}
+
+.category-box a{
+  color:black;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+.feature-icon{
+  font-size:40px;
+  color:#777;
+  margin-bottom:20px;
+}
+
+.features h4{
+  margin-bottom:15px;
+}
+
+.products-section img{
+  height:350px;
+  object-fit:cover;
+  width:100%;
+}
+
+.product-card h5{
+  margin-top:15px;
+  font-size:18px;
+}
+
+.product-card p{
+  color:#555;
+}
+
+.view-all{
+  text-decoration:none;
+  color:black;
+  font-weight:bold;
+}
+
+.testimonial-section{
+  padding:100px 0;
+  background:#fafafa;
+}
+
+.testimonial-text{
+  max-width:800px;
+  margin:auto;
+  line-height:1.6;
+  font-size:40px;
+  color:#555;
+}
+
+.newsletter-section{
+  padding:100px 0;
+}
+
+.newsletter-box{
+  max-width:700px;
+  margin:auto;
+}
+
+.newsletter-box input{
+  width:100%;
+  padding:15px;
+  border:1px solid #ddd;
+}
+
+.newsletter-box button{
+  width:100%;
+  padding:15px;
+  border:none;
+  background:black;
+  color:white;
+  margin-top:10px;
+}
+
+.insta-img{
+  height:200px;
+  width:100%;
+  object-fit:cover;
+}
+
+.footer-section{
+  background:#f8f8f8;
+  padding:80px 0 30px;
+}
+
+.footer-section h5{
+  margin-bottom:20px;
+}
+
+.footer-section ul li{
+  margin-bottom:10px;
+}
+
+.social-icons i{
+  font-size:22px;
+  cursor:pointer;
+}
+
+@media(max-width:768px){
+
+  .hero-section{
+    padding:60px 0;
+  }
+
+  .testimonial-text{
+    font-size:28px;
+  }
+
+  .hero-img{
+    height:300px;
+  }
+
+}
